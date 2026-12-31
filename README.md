@@ -18,7 +18,7 @@
 ---
 
 [![Languages Table](https://img.shields.io/badge/nav-Language%20Table-4c72b0?style=for-the-badge)](#-language-table)
-[![Paradigms](https://img.shields.io/badge/nav-By%20Paradigm-2ca02c?style=for-the-badge)](#-languages-by-paradigm)
+[![Paradigms](https://img.shields.io/badge/nav-By%20Paradigm-2ca02c?style=for-the-badge)](#languages-by-paradigm)
 [![Getting Started](https://img.shields.io/badge/nav-Getting%20Started-d62728?style=for-the-badge)](#-getting-started)
 
 </div>
@@ -40,6 +40,8 @@
 | Started | January 9, 2026 |
 
 ---
+
+<a id="languages-by-paradigm"></a>
 
 ## 🗺️ Languages by Paradigm
 
@@ -206,7 +208,7 @@ mindmap
 | SQL | `hello.sql` | `(Run in any SQL client, e.g., sqlite3, psql)` |
 | Swift | `hello.swift` | `swift hello.swift` |
 | Tcl | `hello.tcl` | `tclsh hello.tcl` |
-| TypeScript | `hello.ts` | `tsc hello.ts --outFile hello_ts.js; node hello_ts.js` (a plain `tsc hello.ts` overwrites `hello.js`) |
+| TypeScript | `hello.ts` | `node hello.ts` (Node 23.6+), or `tsc hello.ts --outDir out; node out/hello.js` (a plain `tsc hello.ts` overwrites `hello.js`) |
 | Vala | `hello.vala` | `valac hello.vala; .\hello.exe` |
 | VB.NET | `hello.vb` | `vbc hello.vb; .\hello.exe` |
 | VBScript | `hello.vbs` | `cscript hello.vbs` |
@@ -295,7 +297,7 @@ print_endline "Hello, World!"
 > [!IMPORTANT]
 > Each source file is self-contained — open any `hello.*` at the repo root (plus `Hello.kt` and `hello_matlab.m`) to see the full implementation. Commands above target Windows paths (`.exe`, `.\`) where applicable; adjust for Linux/macOS.
 >
-> Extra folders: `dotnet10/` is a .NET 10 console project (`dotnet run --project dotnet10`); `android/` holds Kotlin, Gradle and XML files for an Android app, with setup notes in the PDF there.
+> Extra folders: `dotnet10/` is a console project that targets .NET 8, despite the folder name (`dotnet run --project dotnet10`); `android/` holds Kotlin, Gradle and XML files for an Android app, with setup notes in the PDF there.
 
 ---
 
